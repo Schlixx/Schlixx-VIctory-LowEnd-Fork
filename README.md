@@ -1,1 +1,1 @@
-# Schlixx-VIctory-LowEnd-Fork
+**Schlixx-VIctory-LowEnd-Fork** does not contain any game files, executables, or copyrighted content. It is a launcher/modification that requires you to use your own legally obtained copy of the game. All files are sourced and executed from your legitimate installation.
